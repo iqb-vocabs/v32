@@ -176,58 +176,78 @@ n0:p4a
 		n0:p6r,
 		n0:u7x,
 		n0:z5g.
-n0:t2x
+n0:h2h
 	a skos:Concept;
 	skos:inScheme n0:;
 	skos:notation "3.1";
+	skos:broader n0:h4x;
+	skos:prefLabel "Verdoppeln im Zahlenraum bis 100"@de.
+n0:d6a
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.2";
+	skos:broader n0:h4x;
+	skos:prefLabel "Halbieren im Zahlenraum bis 100"@de.
+n0:h4x
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3";
+	skos:topConceptOf n0:;
+	skos:prefLabel "Verdoppeln und Halbieren"@de;
+	skos:narrower n0:h2h,
+		n0:d6a.
+n0:t2x
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "4.1";
 	skos:broader n0:t2q;
 	skos:prefLabel "Multiplikation Kernaufgaben"@de.
 n0:c3y
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "3.2";
+	skos:notation "4.2";
 	skos:broader n0:t2q;
 	skos:prefLabel "Multiplikation Ableitungsaufgaben"@de.
 n0:c6s
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "3.3";
+	skos:notation "4.3";
 	skos:broader n0:t2q;
 	skos:prefLabel "Multiplikation Grundvorstellung Räumlich-Simultan"@de.
 n0:c4e
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "3.4";
+	skos:notation "4.4";
 	skos:broader n0:t2q;
 	skos:prefLabel "Multiplikation Grundvorstellung Zeitlich-Sukzessiv"@de.
 n0:t6v
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "3.5";
+	skos:notation "4.5";
 	skos:broader n0:t2q;
 	skos:prefLabel "Multiplikation Grundvorstellung Multiplikativer Vergleich"@de.
 n0:s3b
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "3.6";
+	skos:notation "4.6";
 	skos:broader n0:t2q;
 	skos:prefLabel "Multiplikation am 100er Punktefeld"@de.
 n0:d3d
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "3.7";
+	skos:notation "4.7";
 	skos:broader n0:t2q;
 	skos:prefLabel "Multiplikation Rechengesetze"@de.
 n0:t9p
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "3.8";
+	skos:notation "4.8";
 	skos:broader n0:t2q;
 	skos:prefLabel "Multiplikation Darstellungswechsel: Ikonisch zu symbolisch"@de.
 n0:t2q
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "3";
+	skos:notation "4";
 	skos:topConceptOf n0:;
 	skos:prefLabel "Multiplikation"@de;
 	skos:narrower n0:t2x,
@@ -241,37 +261,37 @@ n0:t2q
 n0:x4c
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "4.1";
+	skos:notation "5.1";
 	skos:broader n0:y3t;
 	skos:prefLabel "Division Kernaufgaben"@de.
 n0:z9v
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "4.2";
+	skos:notation "5.2";
 	skos:broader n0:y3t;
 	skos:prefLabel "Division Ableitungsaufgaben"@de.
 n0:q2z
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "4.3";
+	skos:notation "5.3";
 	skos:broader n0:y3t;
 	skos:prefLabel "Division Grundvorstellung Aufteilen"@de.
 n0:p4u
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "4.4";
+	skos:notation "5.4";
 	skos:broader n0:y3t;
 	skos:prefLabel "Division Grundvorstellung Verteilen"@de.
 n0:d5u
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "4.5";
+	skos:notation "5.5";
 	skos:broader n0:y3t;
 	skos:prefLabel "Division Darstellungswechsel: Ikonisch zu symbolisch"@de.
 n0:y3t
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "4";
+	skos:notation "5";
 	skos:topConceptOf n0:;
 	skos:prefLabel "Division"@de;
 	skos:narrower n0:x4c,
@@ -279,58 +299,125 @@ n0:y3t
 		n0:q2z,
 		n0:p4u,
 		n0:d5u.
+n0:a9c
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "6.1";
+	skos:broader n0:g2r;
+	skos:prefLabel "Anzahlerfassung am Hunderterpunktefeld"@de.
+n0:v2b
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "6.2";
+	skos:broader n0:g2r;
+	skos:prefLabel "Größenvergleich zwei zweistelliger Zahlen"@de.
+n0:g2r
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "6";
+	skos:topConceptOf n0:;
+	skos:prefLabel "Zahlen flexibel deuten"@de;
+	skos:narrower n0:a9c,
+		n0:v2b.
+n0:p3y
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "7.1";
+	skos:broader n0:p2v;
+	skos:prefLabel "Arithmetische Zahlenfolgen erkennen und fortsetzen"@de.
+n0:p3g
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "7.2";
+	skos:broader n0:p2v;
+	skos:prefLabel "Geometrische Musterfolgen erkennen und ergänzen"@de.
+n0:r9b
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "7.3";
+	skos:broader n0:p2v;
+	skos:prefLabel "Geometrische Musterfolgen erkennen und fortsetzen"@de.
+n0:p2v
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "7";
+	skos:topConceptOf n0:;
+	skos:prefLabel "Zahlen- und Musterfolgen erkennen"@de;
+	skos:narrower n0:p3y,
+		n0:p3g,
+		n0:r9b.
+n0:b4y
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "8.1";
+	skos:broader n0:r2b;
+	skos:prefLabel "Würfelgebäude Anzahlbestimmung Würfel"@de.
+n0:g7u
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "8.2";
+	skos:broader n0:r2b;
+	skos:prefLabel "Würfelgebäude Bauplan Zuordnung"@de.
+n0:r2b
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "8";
+	skos:topConceptOf n0:;
+	skos:prefLabel "Würfelgebäude analysieren"@de;
+	skos:narrower n0:b4y,
+		n0:g7u.
+n0:y2c
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "9";
+	skos:topConceptOf n0:;
+	skos:prefLabel "Achsensymmetrie erkennen"@de.
 n0:c7q
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "5.1";
+	skos:notation "10.1";
 	skos:broader n0:g9z;
 	skos:prefLabel "Stellenwertverständnis: Stellenwerte mit Ziffernkarten"@de.
 n0:g7e
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "5.2";
+	skos:notation "10.2";
 	skos:broader n0:g9z;
 	skos:prefLabel "Stellenwertverständnis: Mehrsystemblöcke bündeln"@de.
 n0:e6g
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "5.3";
+	skos:notation "10.3";
 	skos:broader n0:g9z;
 	skos:prefLabel "Stellenwertverständnis Entbündeln"@de.
 n0:s6p
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "5.4";
+	skos:notation "10.4";
 	skos:broader n0:g9z;
 	skos:prefLabel "Stellenwertverständnis: Zahlen im Zahlenraum bis 1000 ordnen"@de.
 n0:r5d
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "5.5";
+	skos:notation "10.5";
 	skos:broader n0:g9z;
 	skos:prefLabel "Stellenwertverständnis: Zahlen nach Vorgabe bilden (Plättchen in der Stellenwerttafel)"@de.
 n0:d2a
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "5.6";
+	skos:notation "10.6";
 	skos:broader n0:g9z;
 	skos:prefLabel "Stellenwertverständnis: Bündeln"@de.
 n0:h2v
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "5.7";
+	skos:notation "10.7";
 	skos:broader n0:g9z;
 	skos:prefLabel "Stellenwertverständnis: einen Stellenwert ändern (Plättchen in der Stellenwerttafel)"@de.
-n0:q5r
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "5.8";
-	skos:broader n0:g9z;
-	skos:prefLabel "Stellenwertverständnis Darstellungswechsel: symbolisch zu Stellenwerttafel, Mehrsystemblöcken und Stufenschrift"@de.
 n0:g9z
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "5";
+	skos:notation "10";
 	skos:topConceptOf n0:;
 	skos:prefLabel "Stellenwertverständnis"@de;
 	skos:narrower n0:c7q,
@@ -339,125 +426,55 @@ n0:g9z
 		n0:s6p,
 		n0:r5d,
 		n0:d2a,
-		n0:h2v,
-		n0:q5r.
+		n0:h2v.
 n0:p6p
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "6.1";
+	skos:notation "11.1";
 	skos:broader n0:g5u;
 	skos:prefLabel "Zahlverständnis: Orientierung am 100er Zahlenstrahl"@de.
 n0:e2p
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "6.2";
+	skos:notation "11.2";
 	skos:broader n0:g5u;
 	skos:prefLabel "Zahlverständnis: Zahlen mit Material darstellen"@de.
 n0:t2u
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "6.3";
+	skos:notation "11.3";
 	skos:broader n0:g5u;
 	skos:prefLabel "Zahlverständnis: Nachbarzehner"@de.
 n0:z9y
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "6.4";
+	skos:notation "11.4";
 	skos:broader n0:g5u;
 	skos:prefLabel "Zahlverständnis: Nachbarhunderter"@de.
 n0:d6r
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "6.5";
+	skos:notation "11.5";
 	skos:broader n0:g5u;
 	skos:prefLabel "Zahlverständnis: Orientierung am 1000er Zahlenstrahl"@de.
+n0:q5r
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "11.6";
+	skos:broader n0:g5u;
+	skos:prefLabel "Stellenwertverständnis Darstellungswechsel: symbolisch zu Stellenwerttafel, Mehrsystemblöcken und Stufenschrift"@de.
 n0:g5u
 	a skos:Concept;
 	skos:inScheme n0:;
-	skos:notation "6";
+	skos:notation "11";
 	skos:topConceptOf n0:;
 	skos:prefLabel "Zahlverständnis"@de;
 	skos:narrower n0:p6p,
 		n0:e2p,
 		n0:t2u,
 		n0:z9y,
-		n0:d6r.
-n0:y7g
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.1";
-	skos:broader n0:r4z;
-	skos:prefLabel "Verdoppeln im Zahlenraum bis 100"@de.
-n0:s2t
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.2";
-	skos:broader n0:r4z;
-	skos:prefLabel "Halbieren im Zahlenraum bis 100"@de.
-n0:g3s
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.3";
-	skos:broader n0:r4z;
-	skos:prefLabel "Anzahlerfassung am Hunderterpunktefeld"@de.
-n0:d2f
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.4";
-	skos:broader n0:r4z;
-	skos:prefLabel "Größenvergleich zwei zweistelliger Zahlen"@de.
-n0:p3y
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.5";
-	skos:broader n0:r4z;
-	skos:prefLabel "Arithmetische Zahlenfolgen erkennen und fortsetzen"@de.
-n0:p3g
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.6";
-	skos:broader n0:r4z;
-	skos:prefLabel "Geometrische Musterfolgen erkennen und ergänzen"@de.
-n0:r9b
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.7";
-	skos:broader n0:r4z;
-	skos:prefLabel "Geometrische Musterfolgen erkennen und fortsetzen"@de.
-n0:b4y
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.8";
-	skos:broader n0:r4z;
-	skos:prefLabel "Würfelgebäude Anzahlbestimmung Würfel"@de.
-n0:g7u
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.9";
-	skos:broader n0:r4z;
-	skos:prefLabel "Würfelgebäude Bauplan Zuordnung"@de.
-n0:b6x
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7.10";
-	skos:broader n0:r4z;
-	skos:prefLabel "Achsensymmetrie"@de.
-n0:r4z
-	a skos:Concept;
-	skos:inScheme n0:;
-	skos:notation "7";
-	skos:topConceptOf n0:;
-	skos:prefLabel "Andere"@de;
-	skos:narrower n0:y7g,
-		n0:s2t,
-		n0:g3s,
-		n0:d2f,
-		n0:p3y,
-		n0:p3g,
-		n0:r9b,
-		n0:b4y,
-		n0:g7u,
-		n0:b6x.
+		n0:d6r,
+		n0:q5r.
 n0:
 	a skos:ConceptScheme;
 	dct:creator "IQB - Institut zur Qualitätsentwicklung im Bildungswesen"@de;
@@ -468,8 +485,12 @@ n0:
 	skos:hasTopConcept
 		n0:b9e,
 		n0:p4a,
+		n0:h4x,
 		n0:t2q,
 		n0:y3t,
+		n0:g2r,
+		n0:p2v,
+		n0:r2b,
+		n0:y2c,
 		n0:g9z,
-		n0:g5u,
-		n0:r4z.
+		n0:g5u.
