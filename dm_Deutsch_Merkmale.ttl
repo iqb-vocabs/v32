@@ -1,0 +1,230 @@
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>. 
+@prefix dc: <http://purl.org/dc/elements/1.1/>.
+@prefix n0: <https://w3id.org/iqb/v32/dm/>. 
+
+n0:t4a
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "1.1.1";
+	skos:broader n0:a3x;
+	skos:prefLabel "Schnelle und genaue Worterkennung"@de.
+n0:a3x
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "1.1";
+	skos:broader n0:e6a;
+	skos:prefLabel "Wort"@de;
+	skos:narrower n0:t4a.
+n0:r3r
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "1.2.1";
+	skos:broader n0:b9y;
+	skos:prefLabel "Lesegeschwindigkeit auf Satzebene"@de.
+n0:b9y
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "1.2";
+	skos:broader n0:e6a;
+	skos:prefLabel "Satz"@de;
+	skos:narrower n0:r3r.
+n0:e6a
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "1";
+	skos:topConceptOf n0:;
+	skos:prefLabel "Lesen"@de;
+	skos:narrower n0:a3x,
+		n0:b9y.
+n0:c9z
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.1.1";
+	skos:broader n0:c3c;
+	skos:prefLabel "Aufforderungen inhaltlich verstehen"@de.
+n0:e5z
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.1.2";
+	skos:broader n0:c3c;
+	skos:prefLabel "Gesprächsbeiträge verfolgen"@de.
+n0:c3c
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.1";
+	skos:broader n0:q4q;
+	skos:prefLabel "Aufforderungen"@de;
+	skos:narrower n0:c9z,
+		n0:e5z.
+n0:h2t
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.2.1";
+	skos:broader n0:f2a;
+	skos:prefLabel "Fragen inhaltlich verstehen"@de.
+n0:g9f
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.2.2";
+	skos:broader n0:f2a;
+	skos:prefLabel "Gesprächsbeiträge verfolgen"@de.
+n0:f2a
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.2";
+	skos:broader n0:q4q;
+	skos:prefLabel "Fragen"@de;
+	skos:narrower n0:h2t,
+		n0:g9f.
+n0:t9x
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.3.1";
+	skos:broader n0:a5c;
+	skos:prefLabel "Rezeptiver Wortschatz"@de.
+n0:h7y
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.3.2";
+	skos:broader n0:a5c;
+	skos:prefLabel "Lexikalisch-syntaktisches Verstehen"@de.
+n0:a5c
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.3";
+	skos:broader n0:q4q;
+	skos:prefLabel "Semantik"@de;
+	skos:narrower n0:t9x,
+		n0:h7y.
+n0:v6b
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.4.1";
+	skos:broader n0:q9b;
+	skos:prefLabel "Beziehungen durch Präpositionen zuhörend verstehen"@de.
+n0:q9b
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.4";
+	skos:broader n0:q4q;
+	skos:prefLabel "Präpositionen"@de;
+	skos:narrower n0:v6b.
+n0:c9g
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.5.1";
+	skos:broader n0:z2e;
+	skos:prefLabel "Prosodische Hervorhebungen im Satz erkennen"@de.
+n0:a6y
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.5.2";
+	skos:broader n0:z2e;
+	skos:prefLabel "Gesprächsbeiträge verfolgen"@de.
+n0:z2e
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2.5";
+	skos:broader n0:q4q;
+	skos:prefLabel "Wo/wann"@de;
+	skos:narrower n0:c9g,
+		n0:a6y.
+n0:q4q
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "2";
+	skos:topConceptOf n0:;
+	skos:prefLabel "Zuhören"@de;
+	skos:narrower n0:c3c,
+		n0:f2a,
+		n0:a5c,
+		n0:q9b,
+		n0:z2e.
+n0:q3u
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.1.1";
+	skos:broader n0:f6f;
+	skos:prefLabel "Identifizieren fehlerhafter Wortschreibungen"@de.
+n0:f6f
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.1";
+	skos:broader n0:z3u;
+	skos:prefLabel "Fehler erkennen"@de;
+	skos:narrower n0:q3u.
+n0:q9p
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.2.1";
+	skos:broader n0:d9e;
+	skos:prefLabel "Erkennen von orthografischen Regelmäßigkeiten/Kennen von orthografischen Regeln"@de.
+n0:z7b
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.2.2";
+	skos:broader n0:d9e;
+	skos:prefLabel "Identifizieren fehlerhafter Wortschreibungen"@de.
+n0:d9e
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.2";
+	skos:broader n0:z3u;
+	skos:prefLabel "Richtiges erkennen"@de;
+	skos:narrower n0:q9p,
+		n0:z7b.
+n0:r2e
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.3.1";
+	skos:broader n0:x6h;
+	skos:prefLabel "Laut- und Buchstabenfolgen erkennen"@de.
+n0:p3f
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.3.2";
+	skos:broader n0:x6h;
+	skos:prefLabel "Graphem-Phonem-Korrespondenz können"@de.
+n0:x6h
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.3";
+	skos:broader n0:z3u;
+	skos:prefLabel "Wortanfang"@de;
+	skos:narrower n0:r2e,
+		n0:p3f.
+n0:f7r
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.4.1";
+	skos:broader n0:f3p;
+	skos:prefLabel "Erkennen und untersuchen silbischer Wortstrukturen"@de.
+n0:f3p
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3.4";
+	skos:broader n0:z3u;
+	skos:prefLabel "Silbentrennung"@de;
+	skos:narrower n0:f7r.
+n0:z3u
+	a skos:Concept;
+	skos:inScheme n0:;
+	skos:notation "3";
+	skos:topConceptOf n0:;
+	skos:prefLabel "Orthografie"@de;
+	skos:narrower n0:f6f,
+		n0:d9e,
+		n0:x6h,
+		n0:f3p.
+n0:
+	a skos:ConceptScheme;
+	dct:creator "IQB - Institut zur Qualitätsentwicklung im Bildungswesen"@de;
+	dct:title "BKT und StarS - Deutsch weitere inhaltliche Merkmale:: Hierarchie"@de;
+	dc:title "BKT und StarS - Deutsch weitere inhaltliche Merkmale:: Hierarchie"@de;
+	dc:description "BKT und StarS - Deutsch weitere inhaltliche Merkmale:: Hierarchie"@de;
+	dct:license <https://creativecommons.org/publicdomain/zero/1.0/deed.de>;
+	skos:hasTopConcept
+		n0:e6a,
+		n0:q4q,
+		n0:z3u.

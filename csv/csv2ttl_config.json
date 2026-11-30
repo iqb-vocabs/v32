@@ -95,6 +95,23 @@
             "value": ""
           }
         ]
+      },
+      {
+        "id": "dm",
+        "title": [
+          {
+            "lang": "de",
+            "value": "Deutsch weitere inhaltliche Merkmale:: Hierarchie"
+          }
+        ],
+        "filenameSource": "dm_Deutsch_Merkmale.csv",
+        "filenameTarget": "dm_Deutsch_Merkmale.ttl",
+        "description": [
+          {
+            "lang": "de",
+            "value": ""
+          }
+        ]
       }
     ]
   }
