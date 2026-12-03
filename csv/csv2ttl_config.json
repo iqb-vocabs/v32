@@ -84,7 +84,7 @@
         "title": [
           {
             "lang": "de",
-            "value": "Mathematik weitere inhaltliche Merkmale:: Hierarchie"
+            "value": "Mathematik - Spezifische Fähigkeiten"
           }
         ],
         "filenameSource": "mm_Mathematik_Merkmale.csv",
@@ -101,7 +101,7 @@
         "title": [
           {
             "lang": "de",
-            "value": "Deutsch weitere inhaltliche Merkmale:: Hierarchie"
+            "value": "Deutsch - Spezifische Fähigkeiten"
           }
         ],
         "filenameSource": "dm_Deutsch_Merkmale.csv",

@@ -220,9 +220,9 @@ n0:z3u
 n0:
 	a skos:ConceptScheme;
 	dct:creator "IQB - Institut zur Qualitätsentwicklung im Bildungswesen"@de;
-	dct:title "BKT und StarS - Deutsch weitere inhaltliche Merkmale:: Hierarchie"@de;
-	dc:title "BKT und StarS - Deutsch weitere inhaltliche Merkmale:: Hierarchie"@de;
-	dc:description "BKT und StarS - Deutsch weitere inhaltliche Merkmale:: Hierarchie"@de;
+	dct:title "BKT und StarS - Deutsch - Spezifische Fähigkeiten"@de;
+	dc:title "BKT und StarS - Deutsch - Spezifische Fähigkeiten"@de;
+	dc:description "BKT und StarS - Deutsch - Spezifische Fähigkeiten"@de;
 	dct:license <https://creativecommons.org/publicdomain/zero/1.0/deed.de>;
 	skos:hasTopConcept
 		n0:e6a,
